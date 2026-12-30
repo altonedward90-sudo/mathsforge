@@ -1,0 +1,16 @@
+# MathsForge
+
+Generates A-level style maths questions with worked solutions.
+
+**Status:** early development
+
+## Planned features
+- Random questions from reusable templates
+- Step-by-step solutions
+- Tests that check each answer
+
+## Contributing
+Ideas and pull requests are welcome. Please open an issue first.
+
+## Licence
+MIT
